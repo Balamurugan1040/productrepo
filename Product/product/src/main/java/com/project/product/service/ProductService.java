@@ -23,6 +23,7 @@ public class ProductService {
 			return productRepo.save(product);
 		} catch (Exception e) {
 			e.printStackTrace();
+			System.out.print("Product not saved in the database");
 			return null;
 		}
 	}
